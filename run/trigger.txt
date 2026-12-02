@@ -1,1 +1,1 @@
-trigger-first 45M from 13560
+trigger-1 public start 45M
