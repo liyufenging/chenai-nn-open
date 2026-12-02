@@ -1,0 +1,1 @@
+trigger-first 45M from 13560
