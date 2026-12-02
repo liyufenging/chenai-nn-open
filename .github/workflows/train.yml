@@ -47,7 +47,7 @@ jobs:
           mkdir -p nn
           if git fetch origin weights --depth 1 2>/dev/null; then git show origin/weights:last.pt > /tmp/p.pt 2>/dev/null; fi
           if [ -s /tmp/p.pt ]; then L has_prev $(du -h /tmp/p.pt | cut -f1); else
-            wget -q -T 120 -t 2 https://aka.doubaocdn.com/s/sM6URqSFig -O /tmp/p.pt || { L no_init; exit 1; }
+            wget -q -T 180 -t 3 https://aka.doubaocdn.com/s/sM6URqSFig -O /tmp/p.pt || { L no_init; exit 1; }
             L from_init
           fi
           cat > /tmp/up.py <<'PY'
